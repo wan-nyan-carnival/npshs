@@ -47,7 +47,7 @@ export default {
             {
               name: "Nicole",
               score: "5319",
-              url: "https://youtu.be/w2rpD9FRaec",
+              url: "https://www.youtube.com/watch?v=w2rpD9FRaec",
             },
           ],
           steps: [

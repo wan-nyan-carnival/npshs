@@ -159,13 +159,13 @@ export default {
 
       4: [
         {
-          image: `/npshs/img/${no}/poke4.png`,
+          image: `/npshs/img/${no}/poke4a.png`,
           info: {
             area: "公園(夜) Lv2",
             pose: "変動(1000)",
             position: "胴",
             friend: ["ニンフィア"],
-            others: "ピチュー、ヒバニー、ドードリオ、ミツハニー、ヘラクロス",
+            others: "ピチュー、サルノリ、ヒバニー、ドードリオ、ミツハニー、ヘラクロス",
           },
           videos: [
             {
@@ -182,7 +182,27 @@ export default {
             { type: "text", content: "ドードリオもリンゴで誘導。" },
             { type: "text", content: "眠っているドダイトスにリンゴをぶつけるとあくびをすることがあり、その瞬間を撮影する。" },
           ]
-        }
+        },
+        {
+          image: `/npshs/img/${no}/poke4b.png`,
+          info: {
+            area: "抜け道(昼)",
+            pose: "変動(1000)",
+            position: "頭と頭の間",
+            friend: ["ドードリオ"],
+            others: "ピチュー、ヒバニー、ドダイトス",
+          },
+          videos: [
+            {
+              name: "Milc",
+              score: "",
+              url: "https://x.com/StrawberryMilc/status/1633444642678247426",
+            },
+          ],
+          steps: [
+            { type: "text", content: "ドダイトスがドードリオを威嚇しているところを撮影。" },
+          ]
+        },
       ],
     }
   };

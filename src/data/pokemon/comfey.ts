@@ -15,7 +15,7 @@ export default {
             pose: "変動(1000)",
             position: "頭",
             friend: [""],
-            others: "キュワワー",
+            others: "キュワワー、サルノリ",
           },
           videos: [
             {
@@ -25,14 +25,15 @@ export default {
             },
           ],
           steps: [
-            { type: "text", content: "誰か書いて。" },
+            { type: "text", content: "花畑エリアに入った直後の右側にあるフラワーをオーブで点灯し、キュワワーたちを集める。これらをフラワーが2つ写る位置まで誘導し、黄色い花をなでるようなランダムモーションを取ったところを撮影。" },
+            { type: "text", content: "花畑に入る少し前の段階で、サルノリに向けて足止め用のリンゴを投げておくと、サルノリの誘導が楽になる。" },
           ]
         }
       ],
 
       2: [
         {
-          image: `/npshs/img/${no}/poke2.png`,
+          image: `/npshs/img/${no}/poke2a.png`,
           info: {
             area: "抜け道(昼)",
             pose: "変動(1000)",
@@ -48,9 +49,29 @@ export default {
             },
           ],
           steps: [
-            { type: "text", content: "誰か書いて。" },
+            { type: "text", content: "ドダイトスとドードリオの戦いが終わったタイミングでフラワーにオーブを当てるとキュワワーが寄ってきて喜ぶ動作を行う。ピチューとヒバニーが地面に降りてから喜んでいる動作に合わせて撮影する。" },
           ]
-        }
+        },
+        {
+          image: `/npshs/img/${no}/poke2b.png`,
+          info: {
+            area: "公園(昼) Lv3",
+            pose: "変動(800)",
+            position: "頭",
+            friend: [""],
+            others: "フラージェス、キュワワー、バッフロン、ビビヨン",
+          },
+          videos: [
+            {
+              name: "quo",
+              score: "5127",
+              url: "https://www.youtube.com/watch?v=YUgE9wwqQ_I",
+            },
+          ],
+          steps: [
+            { type: "text", content: "ターボで素早くキュワワーに近づき、サーチを使って左右に揺れるような動作を行ったところを撮影。" },
+          ]
+        },
       ],
 
       3: [
@@ -76,9 +97,9 @@ export default {
             },
           ],
           steps: [
-            { type: "text", content: "誰か書いて。" },
+            { type: "text", content: "花畑エリアに入った直後の右側にあるフラワーをオーブで点灯し、キュワワーたちを集める。これらをフラワーが2つ写る位置まで誘導し、リンゴを食べた後の喜んでいるところを撮影。" },
           ]
-        }
+        },
       ],
 
       4: [
@@ -99,7 +120,8 @@ export default {
             },
           ],
           steps: [
-            { type: "text", content: "誰か書いて。" },
+            { type: "text", content: "花畑エリアに入った直後の右側にあるフラワーをオーブで点灯し、キュワワーたちを集める。これらをフラワーが2つ写る位置まで誘導し、リンゴを食べているところを撮影。" },
+            { type: "text", content: "花畑に入る少し前の段階で、サルノリに向けて足止め用のリンゴを投げておくと、サルノリの誘導が楽になる。" },
           ]
         }
       ],

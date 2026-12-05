@@ -19,6 +19,11 @@ export default {
           },
           videos: [
             {
+              name: "かける",
+              score: "6000",
+              url: "https://www.youtube.com/watch?v=QfgGJEH_50g",
+            },
+            {
               name: "André",
               score: "6000",
               url: "https://www.youtube.com/watch?v=_fYgahitKIE",

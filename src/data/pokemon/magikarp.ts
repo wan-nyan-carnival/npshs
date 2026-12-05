@@ -137,7 +137,7 @@ export default {
             pose: "固定(950)",
             position: "胴(※)",
             friend: ["ピジョット"],
-            others: "ビッパ、スワンナ",
+            others: "ビッパ、スワンナ、コアルヒー、コイキング",
           },
           videos: [
             {

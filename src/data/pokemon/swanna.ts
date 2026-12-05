@@ -44,7 +44,7 @@ export default {
             pose: "変動(1000)",
             position: "目",
             friend: [""],
-            others: "スワンナ、コアルヒー、ビッパ、モジャンボ",
+            others: "スワンナ、コアルヒー、ビッパ、モジャンボ、コイキング",
           },
           videos: [
             {
@@ -94,7 +94,7 @@ export default {
             pose: "変動(1000)",
             position: "胴",
             friend: [""],
-            others: "スワンナ、コアルヒー、ビッパ、モジャンボ",
+            others: "スワンナ、コアルヒー、ビッパ、モジャンボ、コイキング",
           },
           videos: [
             {

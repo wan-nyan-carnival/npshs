@@ -38,7 +38,7 @@ export default {
             pose: "変動(1000)",
             position: "頭",
             friend: [""],
-            others: "カメックス、サニーゴ",
+            others: "カメックス、ピカチュウ、サニーゴ",
           },
           videos: [
             {

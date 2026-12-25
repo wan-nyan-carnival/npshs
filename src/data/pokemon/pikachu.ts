@@ -23,14 +23,10 @@ export default {
               score: "5544",
               url: "https://www.youtube.com/watch?v=MSdMdoBIqx8",
             },
-            {
-              name: "",
-              score: "",
-              url: "https://www.youtube.com/watch?v=kGyNHv6xZS8",
-            },
           ],
           steps: [
-            { type: "text", content: "誰か書いて。" },
+            { type: "text", content: "マケンカニを用いた永続ブレーキの詳細はURLを参照。\nhttps://www.youtube.com/watch?v=ZiunK-kxoYY" },
+            { type: "text", content: "ピカチュウはリンゴの誘導では越えられないラインがあり、ランダム移動でラインを跨がせることでリンゴでの誘導ができるようになる。詳細はURLを参照。\nhttps://www.youtube.com/watch?v=kGyNHv6xZS8&t=710s" },
           ]
         }
       ],
@@ -53,7 +49,8 @@ export default {
             },
           ],
           steps: [
-            { type: "text", content: "誰か書いて。" },
+            { type: "text", content: "マケンカニを用いた永続ブレーキの詳細はURLを参照。\nhttps://www.youtube.com/watch?v=ZiunK-kxoYY" },
+            { type: "text", content: "ピカチュウはリンゴの誘導では越えられないラインがあり、ランダム移動でラインを跨がせることでリンゴでの誘導ができるようになる。詳細はURLを参照。\nhttps://www.youtube.com/watch?v=kGyNHv6xZS8&t=710s" },
           ]
         }
       ],

@@ -65,9 +65,9 @@ export default {
           },
           videos: [
             {
-              name: "",
-              score: "",
-              url: "",
+              name: "Whom Snaps",
+              score: "5126",
+              url: "https://www.youtube.com/watch?v=Ii8eSFn449c",
             },
           ],
           steps: [

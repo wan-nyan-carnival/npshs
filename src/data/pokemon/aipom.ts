@@ -58,7 +58,7 @@ export default {
             pose: "変動(1000)",
             position: "胴",
             friend: ["エイパム"],
-            others: "",
+            others: "コイキング",
           },
           videos: [
             {
@@ -86,7 +86,7 @@ export default {
             pose: "変動(1000)",
             position: "胴",
             friend: ["エイパム"],
-            others: "",
+            others: "コイキング",
           },
           videos: [
             {
@@ -109,7 +109,7 @@ export default {
             pose: "変動(1000)",
             position: "胴",
             friend: ["エイパム"],
-            others: "",
+            others: "コイキング",
           },
           videos: [
             {

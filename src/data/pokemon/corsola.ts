@@ -25,7 +25,7 @@ export default {
             },
           ],
           steps: [
-            { type: "text", content: "誰か書いて。" },
+            { type: "text", content: "キレイハナを用いた永続ブレーキの詳細はURLを参照。\nhttps://www.youtube.com/watch?v=kSeCzQibBdQ" },
           ]
         }
       ],
@@ -48,7 +48,7 @@ export default {
             },
           ],
           steps: [
-            { type: "text", content: "誰か書いて。" },
+            { type: "text", content: "キレイハナを用いた永続ブレーキの詳細はURLを参照。\nhttps://www.youtube.com/watch?v=kSeCzQibBdQ" },
           ]
         }
       ],

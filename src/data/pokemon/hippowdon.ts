@@ -144,7 +144,7 @@ export default {
             pose: "変動(800)",
             position: "頭",
             friend: ["アチャモ"],
-            others: "カバルドン、バルジーナ",
+            others: "カバルドン、バルジーナ、スナヘビ、エレザード",
           },
           videos: [
             {

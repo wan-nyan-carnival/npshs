@@ -32,7 +32,27 @@ export default {
 
       2: [
         {
-          image: `/npshs/img/${no}/poke2.png`,
+          image: `/npshs/img/${no}/poke2a.png`,
+          info: {
+            area: "遺跡 Lv3",
+            pose: "変動(2000)",
+            position: "頭",
+            friend: [""],
+            others: "ワタシラガ、オーベム、ゴルーグ",
+          },
+          videos: [
+            {
+              name: "",
+              score: "",
+              url: "",
+            },
+          ],
+          steps: [
+            { type: "text", content: "誰か書いて。" },
+          ]
+        },
+        {
+          image: `/npshs/img/${no}/poke2b.png`,
           info: {
             area: "遺跡 Lv3",
             pose: "変動(2000)",
@@ -50,7 +70,7 @@ export default {
           steps: [
             { type: "text", content: "誰か書いて。" },
           ]
-        }
+        },
       ],
 
       3: [
